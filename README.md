@@ -6,7 +6,7 @@
 
 # <div align="left">GitHub Stats</div>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=villarley&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=felipevega2x&theme=radical)
 
 <!--
 **felipevega2x/felipevega2x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
