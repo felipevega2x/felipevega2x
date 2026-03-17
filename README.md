@@ -1,4 +1,12 @@
-## Hi there 👋
+# <div align="left">Hi Guys 👋</div>
+
+- 🌱 I’m currently learning AI Development, Node.js and Next.js.
+- 🫆 2 years of experience in backend and frontend with own projects.
+- 🌍 Interested in open source contributions.
+
+# <div align="left">GitHub Stats</div>
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=villarley&theme=radical)
 
 <!--
 **felipevega2x/felipevega2x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
